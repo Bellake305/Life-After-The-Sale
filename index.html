@@ -364,7 +364,7 @@ html body .hero-side .intro-line.l2{font-size:clamp(22px,2.35vw,30px)}
 @media (max-width:380px){html body .hero-side .intro-line.l1{font-size:24px}}
 .how{background:var(--white);padding:110px 0 120px;border-top:1px solid var(--line)}
 .how-title{font-size:clamp(36px,4.4vw,58px);margin:0 0 44px}
-.how-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.how-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:1000px}
 .how-step{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:30px 30px 32px}
 .how-n{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--white);font-weight:700;font-size:15px;margin-bottom:18px}
 .how-step h3{font-family:var(--display);font-size:clamp(20px,1.8vw,24px);font-weight:600;line-height:1.25;margin:0 0 10px;letter-spacing:-.01em}
@@ -384,6 +384,7 @@ html body .hero-side .intro-line.l2{font-size:clamp(22px,2.35vw,30px)}
 .mk-group li span{width:7px;height:7px;border-radius:50%;background:var(--amber);margin-top:.62em;justify-self:start}
 @media (max-width:980px){.how-steps{grid-template-columns:1fr}.mk-grid{grid-template-columns:1fr}}
 @media (max-width:760px){.how{padding:80px 0}.how-step,.mk-group{padding:24px 22px}}
+.mk-text{margin:0;line-height:1.6;color:var(--ink);font-size:17px}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .js .reveal,.js .hero h1 .w{opacity:1!important;transform:none!important}
@@ -554,7 +555,7 @@ html body .hero-side .intro-line.l2{font-size:clamp(22px,2.35vw,30px)}
         </div>
         <div class="prose">
           <p class="reveal">It is allowing me to gain new knowledge and information, realise new capabilities, connect with interesting and inspirational new people, and have experiences I never thought possible.</p>
-          <p class="reveal">Tuning into and trusting that intuitive wisdom has guided me to write my first book and to this new life’s adventure I am now on.</p>
+          <p class="reveal">Tuning into and trusting that intuitive wisdom has guided me to write extensively and to this new life’s adventure I am now on.</p>
         </div>
       </div>
 
@@ -580,7 +581,6 @@ html body .hero-side .intro-line.l2{font-size:clamp(22px,2.35vw,30px)}
       <div class="how-steps">
         <div class="how-step reveal"><span class="how-n">1</span><h3>A first conversation, free of charge.</h3><p>An open, confidential conversation about where you are and what you’re facing. No agenda and no obligation to go past this initial conversation.</p></div>
         <div class="how-step reveal d1"><span class="how-n">2</span><h3>Continue only if it’s helpful.</h3><p>If we both feel I can genuinely help, we can meet again — one session at a time. No packages, no contracts, no commitment.</p></div>
-        <div class="how-step reveal d2"><span class="how-n">3</span><h3>Pay as you go.</h3><p>Each session is €250 and runs for 60–90 minutes. You pay for each session as it happens, and you can stop whenever you wish.</p></div>
       </div>
       <p class="how-share reveal">Where it’s helpful, I’ll share my own experience of the same transition — what I felt, what I learned, and what made the difference — but the conversation is always about you and where you are now.</p>
       <div class="how-why reveal">
@@ -593,19 +593,19 @@ html body .hero-side .intro-line.l2{font-size:clamp(22px,2.35vw,30px)}
         <div class="mk-grid">
           <div class="mk-group reveal">
             <h4>Engagement</h4>
-            <ul><li><span aria-hidden="true"></span>You enjoy the conversation and are intently interested in what’s being discussed.</li><li><span aria-hidden="true"></span>Time is passing too fast.</li><li><span aria-hidden="true"></span>The conversation enthuses and excites you.</li></ul>
+            <p class="mk-text">You enjoy the conversation, you’re intently interested in what’s being discussed, it enthuses and excites you and time is passing too fast.</p>
           </div>
           <div class="mk-group reveal d1">
             <h4>Value</h4>
-            <ul><li><span aria-hidden="true"></span>There is a feeling of it being beneficial and important for you.</li><li><span aria-hidden="true"></span>You feel it’s reaching somewhere within you that has resonance for you.</li><li><span aria-hidden="true"></span>You feel there is real value in this for you.</li></ul>
+            <p class="mk-text">You feel there is real value in this for you and it’s reaching somewhere within you that has resonance for you.</p>
           </div>
           <div class="mk-group reveal d2">
             <h4>Connection &amp; trust</h4>
-            <ul><li><span aria-hidden="true"></span>You feel a level of connection with the person you are engaged with in this discussion.</li><li><span aria-hidden="true"></span>You find yourself becoming more willing to be open as trust builds</li><li><span aria-hidden="true"></span>You allow a level of vulnerability (owning up to something uncomfortable within yourself)</li></ul>
+            <p class="mk-text">You allow a level of vulnerability (owning up to something uncomfortable within yourself) and a willingness to be open as you feel a level of connection and trust build.</p>
           </div>
           <div class="mk-group reveal d3">
             <h4>Momentum</h4>
-            <ul><li><span aria-hidden="true"></span>You feel motivated to take action.</li><li><span aria-hidden="true"></span>You are eager for a further conversation and to learn more.</li></ul>
+            <p class="mk-text">You feel motivated to take action and are eager for a further conversation and to learn more.</p>
           </div>
         </div>
       </div>
