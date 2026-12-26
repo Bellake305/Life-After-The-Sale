@@ -917,5 +917,18 @@ html body .closing .closing-chip{top:auto!important;bottom:42%!important;right:2
 })();
 </script>
 <script>document.querySelectorAll('.reader-hero img[data-from]').forEach(function(i){var c=document.querySelector('a.art-card[href="#'+i.getAttribute('data-from')+'"] img');if(c)i.src=c.src});</script>
+<script>
+/* "Life After the Sale" links always return to the very top, so the banner shows in full */
+(function(){
+  function toTop(){ try{ window.scrollTo({top:0,behavior:(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth')}); }catch(err){ window.scrollTo(0,0); } }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href="#home"]'); if(!a) return;
+    if(document.body.classList.contains('reading')) return; /* leaving an article: the page router handles it */
+    e.preventDefault();
+    toTop();
+  });
+  window.addEventListener('hashchange',function(){ if(location.hash==='#home'||location.hash===''){ setTimeout(toTop,10); } });
+})();
+</script>
 </body>
 </html>
