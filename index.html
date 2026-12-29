@@ -489,6 +489,12 @@ html body .tw-learn .callout::before,html body .tw-learn .callout::after,html bo
 
 /* Laptop: drop "And you start to ask:" one line lower */
 @media (min-width:981px){html body .ask-block .ask-heading{padding-top:46px}}
+
+/* Mobile home text one step heavier so it reads as crisply as on laptop */
+@media (max-width:760px){
+html body #home .intro-line.l2,html body #home .intro-question,html body #home .ask-pair p,html body #home .qs em,html body #home .cards2 p,html body #home .big-quote p{font-weight:500!important}
+html body #home .ask-pair p:first-child{color:#4f5d66!important}
+}
 </style>
 </head>
 <body>
@@ -534,7 +540,7 @@ html body .tw-learn .callout::before,html body .tw-learn .callout::after,html bo
     <div class="wrap">
       <div class="ask-pair">
         <p class="reveal">The temptation can be to jump back into the familiar and start again — but continuing down the same path doesn’t feel right.</p>
-        <p class="reveal d2">At a deep intuitive level, you feel “there’s more” but it’s not yet clear.</p>
+        <p class="reveal d2">At a deep intuitive level, you feel “there’s more” but it’s not yet clear.</p>
       </div>
       <div class="ask-block">
         <p class="ask-heading reveal"><strong>And you start to ask:</strong></p>
